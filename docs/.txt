@@ -1,0 +1,49 @@
+name: "Live TV"
+key: "live-tv"
+
+name: "Dashboard"
+key: "live-tv-dashboard"
+
+name: "Mosaic"
+key: "mosaic"
+
+name: "My CLips"
+key: "my-clips"
+
+name: "Team Clips"
+key: "team-clips"
+
+name: "Dashboard"
+key: "dashboard"
+
+name: "Engagement"
+key: "engagement"
+
+name: "Analytical"
+key: "analytics"
+
+name: "AI Module",
+key: "ai-module",
+
+name: "Detection Wall"
+key: "detection-wall",
+
+name: "My Collages",
+key: "my-collages",
+
+name: "Team Collages"
+key: "team-collages",
+
+
+name: "AI Topic Module",
+key: "ai-topic-module",
+
+name: "AI Topic Engine",
+key: "ai-topic-engine",
+
+name: "News Chat",
+key: "news-chat",
+
+
+
+
