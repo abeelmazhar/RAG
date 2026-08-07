@@ -6,8 +6,13 @@ __pycache__/
 venv/
 .env
 
+# Gmail / Google OAuth secrets (DO NOT COMMIT)
+credentials.json
+token.json
+
 # Local vector DB / indexes
 db/
+db_gmail/
 *.faiss
 *.pkl
 
